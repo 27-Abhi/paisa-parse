@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "paisa-parse"
-version = "0.1.1"
+version = "0.1.2"
 description = "Hinglish & Indian-English spoken financial entity parser with confidence scores, confirm-back policy, and Pipecat/LiveKit/MCP integrations."
 readme = "README.md"
 license = { text = "MIT" }

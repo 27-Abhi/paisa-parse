@@ -158,9 +158,9 @@ Evaluated on [`benchmarks/stress_test.json`](https://github.com/27-Abhi/paisa-pa
 
 ## Adoption & Community Status (Honest Reporting)
 
-Current status as of **v0.1.1**:
+Current status as of **v0.1.2**:
 
-- **PyPI Downloads**: Tracked live at [pepy.tech/projects/paisa-parse](https://pepy.tech/projects/paisa-parse) and [pypistats.org/packages/paisa-parse](https://pypistats.org/packages/paisa-parse) (badges populate automatically once `0.1.1` is published to PyPI)
+- **PyPI Downloads**: Tracked live at [pepy.tech/projects/paisa-parse](https://pepy.tech/projects/paisa-parse) and [pypistats.org/packages/paisa-parse](https://pypistats.org/packages/paisa-parse) (live badges above)
 - **GitHub Stars / Open Issues**: Tracked at [github.com/27-Abhi/paisa-parse](https://github.com/27-Abhi/paisa-parse) (`0` stars / `0` issues at initial release)
 - **Pipecat / LiveKit Community Listings**: Pending submission (adapters and demos included under `src/paisa_parse/integrations/` and `examples/`)
 

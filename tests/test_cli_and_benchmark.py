@@ -63,7 +63,7 @@ def test_stress_test_benchmark_meets_quality_gate() -> None:
 def test_package_version_and_py_typed() -> None:
     import paisa_parse
 
-    assert paisa_parse.__version__ == "0.1.1"
+    assert paisa_parse.__version__ == "0.1.2"
     assert (ROOT / "src" / "paisa_parse" / "py.typed").is_file()
 
 
@@ -73,4 +73,4 @@ def test_cli_version_flag(capsys: Any) -> None:
     with pytest.raises(SystemExit) as exc:
         cli_main(["--version"])
     assert exc.value.code == 0
-    assert "paisa-parse 0.1.1" in capsys.readouterr().out
+    assert "paisa-parse 0.1.2" in capsys.readouterr().out
