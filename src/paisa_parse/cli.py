@@ -13,6 +13,12 @@ from paisa_parse.policy import ConfirmPolicy
 from paisa_parse.types import EntityType
 
 
+def _get_version() -> str:
+    from paisa_parse import __version__
+
+    return __version__
+
+
 def _configure_utf8_stdio() -> None:
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
@@ -33,6 +39,11 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="paisa-parse",
         description="Parse Hinglish & Indian-English spoken financial entities with confidence scores.",
+    )
+    parser.add_argument(
+        "--version",
+        action="version",
+        version=f"%(prog)s {_get_version()}",
     )
     parser.add_argument(
         "text",

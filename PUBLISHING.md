@@ -16,6 +16,8 @@ Install build/publish tooling (or use `uv`):
 
 ```bash
 python -m pip install --upgrade build twine
+# Clear old artifacts before building
+rm -rf dist            # PowerShell: Remove-Item -Recurse -Force dist
 python -m build
 twine check dist/*
 ```
